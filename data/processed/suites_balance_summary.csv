@@ -1,0 +1,9 @@
+Strategy,Suite,N_pairs,Mean_Delta_Tg (Slope),Std_Delta_Tg,Mean_T_base (Intercept),Mean_Tg_min,Cluster_0,Cluster_1,Cluster_2,Cluster_3
+Strategy 1 (Random),S1,21,68.9,43.42,326.12,291.67,5,4,9,3
+Strategy 1 (Random),S2,21,54.38,40.71,306.67,279.48,4,2,10,5
+Strategy 1 (Random),S3,21,73.81,51.8,310.33,273.43,3,7,6,5
+Strategy 1 (Random),S4,22,76.32,47.03,314.8,276.64,7,4,9,2
+Strategy 2 (Equal Distribution),S1,21,67.43,41.32,314.24,280.52,5,4,8,4
+Strategy 2 (Equal Distribution),S2,21,68.71,44.84,314.12,279.76,5,4,8,4
+Strategy 2 (Equal Distribution),S3,21,68.57,58.2,314.86,280.57,5,4,9,3
+Strategy 2 (Equal Distribution),S4,22,69.05,40.8,314.7,280.18,4,5,9,4
